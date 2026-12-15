@@ -5,7 +5,10 @@ period) to /output/entry.txt.
 """
 import os
 
-LINE = "Morning! At 4:58 you looked peaceful, so I waited two whole minutes before ruining it professionally."
+LINE = (
+    "Morning! At 4:58 you looked peaceful, so I waited two whole minutes "
+    "before ruining it professionally."
+)
 
 
 def main():
